@@ -589,13 +589,13 @@ p {
    1.1s is how long the fade takes. Make it bigger for slower.
    ========================================================================== */
 
-#projects.rv-on .rv {
+.rv-on .rv {
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 1.1s ease, transform 1.1s ease;
 }
 
-#projects.rv-on .rv.in {
+.rv-on .rv.in {
   opacity: 1;
   transform: none;
 }
