@@ -234,7 +234,7 @@
 
   // Setup scroll fade-in animations for project elements using IntersectionObserver
   function setupReveal(on) {
-    var sec = document.getElementById('projects');
+    var sec = document.querySelector('main section');
     if (!sec) return;
     if (io) {
       io.disconnect();
@@ -453,7 +453,7 @@
 
 // Only open specific external links (GitHub, Devpost, LinkedIn, YouTube) in a new tab
   function updateLinkTargets() {
-    var externalDomains = ['github.com', 'devpost.com', 'linkedin.com', 'youtube.com', 'youtu.be', 'instagram.com'];
+    var externalDomains = ['github.com', 'devpost.com', 'linkedin.com', 'youtube.com', 'youtu.be', 'instagram.com', 'star-scout.netlify.app'];
     var links = document.querySelectorAll('a[href]');
 
     links.forEach(function (a) {
